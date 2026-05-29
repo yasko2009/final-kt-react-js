@@ -1,0 +1,25 @@
+.bunner{
+    background-image: url("../../images/bunner.jpg");
+    height: 600px;
+    background-size: cover;
+    padding: 80px 40px;
+    display: flex;
+    gap: 40px;
+    flex-direction: column;
+}
+
+.title {
+   color: #fff;
+   font-size: 96px;
+}
+
+.button {
+   width: 218px;
+   height: 58px;
+   background-color: #339933;
+   color: #fff;
+   border-radius: 6px;
+   border: none;
+   font-size: 20px;
+   cursor: pointer;
+}

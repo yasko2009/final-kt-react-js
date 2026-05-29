@@ -1,0 +1,133 @@
+.footer {
+    padding: 0 40px;
+
+}
+
+.title {
+    font-weight: 700;
+    font-size: 64px;
+    font-style: bold;
+    margin-bottom: 40px;
+    margin-left: 230px;
+    margin-top: 80px;
+}
+
+.info {
+   display: grid;
+   grid-template-columns: 780px 580px;
+   
+}
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.img {
+   width: 1360px;
+   height: 350px;
+   border-radius: 10px;
+   margin-bottom: 80px;
+}
+
+.text {
+    background-color: #F1F3F4;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 32px 0 32px 32px;
+}
+
+.tel {
+    color: #8B8B8B;
+    font-family: Montserrat;
+    font-style: Medium;
+    font-size: 20px;
+}
+
+.number {
+    font-family: Montserrat;
+    font-style: SemiBold;
+    font-size: 40px;
+    line-height: 110.00000000000001%;
+}
+
+.text2 {
+    background-color: #F1F3F4;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 32px 0 32px 32px;
+    margin-top: 32px;
+    margin-bottom: 32px;
+}
+
+.add {
+    color: #8B8B8B;
+    font-family: Montserrat;
+    font-style: Medium;
+    font-size: 20px;
+}
+
+.dub {
+    font-family: Montserrat;
+    font-style: SemiBold;
+    font-size: 40px;
+    line-height: 110.00000000000001%;
+}
+
+.text3 {
+    background-color: #F1F3F4;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 32px 0 32px 32px;
+    gap: 16px;
+    margin-left: 60px;
+}
+
+.socBlock {
+    display: flex;
+    gap: 18.96px;
+}
+
+.soc {
+    color: #8B8B8B;
+    font-family: Montserrat;
+    font-style: Medium;
+    font-size: 20px;
+}
+
+.message {
+    width: 38px;
+    height: 38px;
+}
+
+.text4 {
+    background-color: #F1F3F4;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 32px 0 32px 32px;
+    gap: 16px;
+    margin-left: 60px;
+    margin-top: 32px;
+    margin-bottom: 32px;
+}
+
+.work {
+    color: #8B8B8B;
+    font-family: Montserrat;
+    font-style: Medium;
+    font-size: 20px;
+}
+
+.hours {
+    font-family: Montserrat;
+    font-style: SemiBold;
+    font-size: 40px;
+    line-height: 110.00000000000001%;
+}

@@ -1,0 +1,62 @@
+.authorization {
+    width: 1360px;
+    margin: 0 auto;
+    height: 486px;
+    border-radius: big;
+    background: linear-gradient(to right, #339933, #0B710B);
+    margin-top: 80px;
+}
+
+.sale {
+   font-family: Montserrat;
+   font-weight: 700px;
+   font-style: Bold;
+   font-size: 64px;
+   line-height: 110.00000000000001%;
+   color: #FFFFFF;
+   text-align: center;
+   padding-top: 32px;
+}
+
+.gardener {
+    display: flex;
+}
+
+.gar {
+    margin-top: -19px;
+    margin-left: 32px;
+}
+
+.autor {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.nam {
+    all: unset;
+    width: 430px;
+    height: 26px;
+    background: none;
+    border: 1px solid white;
+    border-radius: 5px;
+    padding: 16px 32px;
+    font-family: Montserrat;
+    font-style: Medium;
+    font-size: 20px;
+    color: #FFFFFF;
+    margin-left: 20px;
+}
+
+.discount {
+    border-radius: 5px;
+    border: 1px solid white;
+    background-color: #FFFFFF;
+    padding: 16px 32px;
+    font-family: Montserrat;
+    font-style: Medium;
+    font-size: 20px;
+    color: #282828;
+    margin-left: 20px;
+    margin-top: 32px;
+}

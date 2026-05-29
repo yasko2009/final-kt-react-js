@@ -1,0 +1,61 @@
+.categories {
+    width: 1360px;
+    margin: 0 auto;
+}
+
+.title {
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+    margin-top: 80px;
+}
+
+.qwe {
+    all: unset;
+   font-weight: 700;
+    font-family: Montserrat;
+    font-style: Bold;
+    font-size: 64px;
+    color: #282828;
+    margin-right: 32px;
+}
+
+.line {
+    border: none;
+    height: 1px;
+    background-color: #DDDDDD;
+    width: 100%;
+}
+
+.all_categories {
+    width: 142px;
+    border: 1px solid #DDDDDD;
+    height: 36px;
+    border-radius: 9%;
+    display: flex;
+    justify-content: center;
+    align-items: center ;
+    color: #8B8B8B;
+    padding: 0 8px;
+}
+
+.text {
+    font-family: Montserrat;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 20px;
+    color: #282828;
+    line-height: 130%;
+    
+}
+
+.image_categ {
+    display: flex;
+    justify-content: space-between;
+}
+
+.image {
+    display: flex;
+    flex-direction: column;
+    align-items: center ;
+}

@@ -1,0 +1,108 @@
+.sale {
+    width: 1360px;
+    margin: 0 auto;
+}
+
+.title {
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+    margin-top: 80px;
+}
+
+.qwe {
+    all: unset;
+    font-weight: 700;
+    font-family: Montserrat;
+    font-style: Bold;
+    font-size: 64px;
+    color: #282828;
+    margin-right: 32px;
+}
+
+.line {
+    border: none;
+    height: 1px;
+    background-color: #DDDDDD;
+    width: 100%;
+}
+
+.all_sale {
+    width: 142px;
+    border: 1px solid #DDDDDD;
+    height: 36px;
+    border-radius: 9%;
+    display: flex;
+    justify-content: center;
+    align-items: center ;
+    color: #8B8B8B;
+    padding: 0 8px;
+}
+
+.text {
+    font-family: Montserrat;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 20px;
+    color: #282828;
+    line-height: 130%;
+    margin-left: 32px;
+}
+
+.total_price {
+    padding: 0 0 32px 32px;
+    display: flex;
+    gap: 16px;
+    align-items: end;
+}
+
+.image_sale {
+    display: flex;
+    justify-content: space-between;
+}
+
+.wer {
+    border-radius: 11px;
+}
+
+.image {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #DDDDDD;
+    border-radius: 12px;
+}
+
+.price {
+   font-family: Montserrat;
+   font-style: SemiBold;
+   font-size: 40px;
+   line-height: 110.00000000000001%;
+   color: #282828;
+}
+
+.pric {
+    font-family: Montserrat;
+    font-style: Medium;
+    font-size: 20px;
+    line-height: 130%;
+    text-decoration: line-through;
+    color: #8B8B8B;
+    margin-top: -10px;
+}
+
+.test {
+    font-family: Montserrat;
+    font-style: SemiBold;
+    font-size: 20px;
+    line-height: 130%;
+    letter-spacing: 3%;
+    color: #FFFFFF;
+    border-radius: 5px;
+    width: 50px;
+    height: 34px;
+    background-color: #339933;
+    position: absolute;
+    margin-left: 238px;
+    padding: 5px 0 0 10px;
+    margin-top: 10px;
+}

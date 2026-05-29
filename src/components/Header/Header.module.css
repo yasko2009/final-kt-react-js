@@ -1,0 +1,25 @@
+.logo {
+    max-width: 70px;
+    max-height: 70px;
+}
+
+.link {
+    height: 26px;
+    gap: 32px;
+    display: flex;
+    font-size: 22px;
+    align-items: center;
+}
+
+.basket {
+    width: 44px;
+    height: 48px;
+}
+
+.header {
+    display: flex;
+    justify-content:space-between;
+    padding: 0 40px  ;
+    align-items: center;
+    height: 128px;
+}

@@ -52,10 +52,17 @@
 .image_categ {
     display: flex;
     justify-content: space-between;
+    gap: 30px;
 }
 
 .image {
     display: flex;
     flex-direction: column;
     align-items: center ;
+}
+
+.wer {
+    width: 100%;
+    min-width: 248px;
+    height: 350px;
 }
